@@ -13,4 +13,12 @@ This system was intended to replace or augment the procurement and inventory sys
 
 ## Languages and Tools
 
-![TOOLS](https://skillicons.dev/icons?i=php,jquery,bootstrap,html,css,js)(https://skillicons.dev)
+[![TOOLS](https://skillicons.dev/icons?i=php,jquery,bootstrap,html,css,js)](https://skillicons.dev)
+
+## Authors
+
+Godwin N. Santiago 
+
+Justin V. Barit
+
+Kyle C. Demavivas
